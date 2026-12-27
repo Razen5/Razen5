@@ -7,7 +7,7 @@
 
 **3D Technical Artist, pipeline & tooling developer.** Building tools, pipelines, and custom integrations for Houdini, Blender, and Maya—with a focus on KineFX, APEX, USD/glTF, and AI/3D workflows.
 
-Based in Casablanca · [nizarzoubir.com](https://nizarzoubir.com)
+Based in Paris · [nizarzoubir.com](https://nizarzoubir.com)
 
 ## Open-Source Contributions
 
