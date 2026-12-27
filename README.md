@@ -1,53 +1,18 @@
-<img width="100%" src="assets/hero-2026-v2.svg" alt="Nizar Zoubir — @Razen5 2026" />
+<a href="https://nizarzoubir.com"><img width="100%" src="assets/nizar.svg" alt="Nizar Zoubir — 3D Technical Artist and Pipeline Developer in Paris, France" /></a>
 
-**3D Technical Artist & pipeline developer.** Building tools, pipelines, and custom integrations for Houdini (KineFX, APEX, Python/VEX), Blender, and Maya, with a focus on USD/glTF and AI/3D workflows.
+I build tools for artists working across **Houdini, Blender and Maya**. I write Python and VEX for rigging and simulation, and use USD and glTF to move assets between applications.
 
-Based in Paris · [nizarzoubir.com](https://nizarzoubir.com)
+[**View my portfolio ↗**](https://nizarzoubir.com)
 
-## Focus
+## Selected open source contributions
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b>DCC &amp; Pipelines</b><br/>
-      Houdini, Blender, and Maya tools, plus USD/glTF interchange.
-    </td>
-    <td width="33%" valign="top">
-      <b>Rigging &amp; Solvers</b><br/>
-      KineFX, APEX, rigging, simulation, and solver workflows.
-    </td>
-    <td width="33%" valign="top">
-      <b>AI &amp; 3D</b><br/>
-      3D reconstruction, generation, and AI-assisted production workflows.
-    </td>
-  </tr>
-</table>
+| Project | What I changed |
+| :--- | :--- |
+| [**AYON Houdini** · #548](https://github.com/ynput/ayon-houdini/pull/548) | Updated product creators to return the instance they create. |
+| [**AYON Maya** · #576](https://github.com/ynput/ayon-maya/pull/576) | Fixed an error that occurred when artists removed a referenced rig. |
+| [**Maya GLB IO** · #2](https://github.com/annomodtutorials/maya-glb-io/pull/2) | Fixed GLB export for meshes with vertex colors. |
+| [**Blender Launcher** · #495](https://github.com/Victor-IX/Blender-Launcher-V2/pull/495) | Fixed how the launcher replaces broken symbolic links on Linux. |
 
-## Open-Source Contributions
+## In the workshop
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/Victor-IX/Blender-Launcher-V2/pull/495"><b>Blender-Launcher-V2 #495</b></a><br/>
-      Fix replacing a dangling Linux symlink when creating <code>bl_symlink</code>.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ynput/ayon-houdini/pull/548"><b>ayon-houdini #548</b></a><br/>
-      Return the created instance from Houdini product creators.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/ynput/ayon-maya/pull/576"><b>ayon-maya #576</b></a><br/>
-      Fix an error when removing a referenced rig.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/annomodtutorials/maya-glb-io/pull/2"><b>maya-glb-io #2</b></a><br/>
-      Fix GLB export failing on meshes with vertex colors.
-    </td>
-  </tr>
-</table>
+I’m exploring procedural rigs and custom solvers with **KineFX and APEX**, alongside AI-assisted 3D reconstruction and generation.
