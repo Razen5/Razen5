@@ -1,74 +1,39 @@
-<div align="center">
+# Nizar Zoubir · Razen5
 
-<img width="100%" src="https://ghchart.rshah.org/2ea043/Razen5" alt="Razen5's live GitHub contribution matrix" />
+<p>
+  <img src="assets/stats-2026.svg" width="49%" alt="Razen5 2026 GitHub stats" />
+  <img src="assets/showcase.png" width="49%" alt="Procedural 3D geometry showcase" />
+</p>
 
-<br/>
+**3D Technical Artist, pipeline & tooling developer.** Building tools, pipelines, and custom integrations for Houdini, Blender, and Maya—with a focus on KineFX, APEX, USD/glTF, and AI/3D workflows.
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razen5&theme=tokyonight" alt="Razen5's contribution activity" />
+Based in Casablanca · [nizarzoubir.com](https://nizarzoubir.com)
 
-</div>
+## Open-Source Contributions
 
-<div align="center">
-
-# Hi, I'm Nizar Zoubir 👋
-
-### 3D Technical Artist / Pipeline & Tooling Developer
-
-I build tools, pipelines, and custom integrations for **Houdini, Blender, and Maya**, with a growing focus on **USD** workflows and **AI/3D research**.
-
-[![Website](https://img.shields.io/badge/Website-nizarzoubir.com-6E56CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nizarzoubir.com)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Razen5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true" alt="Razen5's GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=Razen5&theme=tokyonight&hide_border=true" alt="Razen5's GitHub streak" />
-
-
-</div>
-
-## 🎯 Focus Areas
-
-- **Houdini**: Python, VEX, KineFX, APEX, and custom integrations
-- **Blender & Maya**: add-ons, plugins, and DCC utilities
-- **USD / glTF**: interchange pipelines and asset workflows
-- **Rigging, simulation & solvers**
-- **AI & 3D research**: 3D reconstruction, Gaussian splatting, avatars & motion
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Houdini](https://img.shields.io/badge/Houdini-FF4713?style=for-the-badge&logo=houdini&logoColor=white)
-![VEX](https://img.shields.io/badge/VEX-FF4713?style=for-the-badge&logo=houdini&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![Maya](https://img.shields.io/badge/Maya-0696D7?style=for-the-badge&logo=autodeskmaya&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![USD](https://img.shields.io/badge/USD-5C2D91?style=for-the-badge&logo=openusd&logoColor=white)
-![glTF](https://img.shields.io/badge/glTF-B5A642?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 🌱 Open-Source Contributions
-
-Recent fixes to 3D tooling projects:
-
-- [Victor-IX/Blender-Launcher-V2 #495](https://github.com/Victor-IX/Blender-Launcher-V2/pull/495): fix replacing a dangling Linux symlink when creating `bl_symlink`
-- [ynput/ayon-houdini #548](https://github.com/ynput/ayon-houdini/pull/548): return the created instance from Houdini product creators
-- [ynput/ayon-maya #576](https://github.com/ynput/ayon-maya/pull/576): fix an error when removing a referenced rig
-- [annomodtutorials/maya-glb-io #2](https://github.com/annomodtutorials/maya-glb-io/pull/2): fix GLB export failing on meshes with vertex colors
-
----
-
-<div align="center">
-
-📫 **Get in touch:** [nizarzoubir.com](https://nizarzoubir.com)
-
-</div>
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/Victor-IX/Blender-Launcher-V2/pull/495"><b>Victor-IX/Blender-Launcher-V2 #495</b></a><br/>
+      Fix replacing a dangling Linux symlink when creating <code>bl_symlink</code>.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/ynput/ayon-houdini/pull/548"><b>ynput/ayon-houdini #548</b></a><br/>
+      Return the created instance from Houdini product creators.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/ynput/ayon-maya/pull/576"><b>ynput/ayon-maya #576</b></a><br/>
+      Fix an error when removing a referenced rig.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/annomodtutorials/maya-glb-io/pull/2"><b>annomodtutorials/maya-glb-io #2</b></a><br/>
+      Fix GLB export failing on meshes with vertex colors.
+    </td>
+  </tr>
+</table>
