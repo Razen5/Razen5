@@ -7,7 +7,6 @@
 I build tools, pipelines, and custom integrations for **Houdini, Blender, and Maya**, with a growing focus on **USD** workflows and **AI/3D research**.
 
 [![Website](https://img.shields.io/badge/Website-nizarzoubir.com-6E56CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nizarzoubir.com)
-[![X](https://img.shields.io/badge/X-@Polyrazen-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Polyrazen)
 
 </div>
 
@@ -63,6 +62,6 @@ Recent fixes to 3D tooling projects:
 
 <div align="center">
 
-📫 **Get in touch:** [nizarzoubir.com](https://nizarzoubir.com) · [X @Polyrazen](https://x.com/Polyrazen)
+📫 **Get in touch:** [nizarzoubir.com](https://nizarzoubir.com)
 
 </div>
