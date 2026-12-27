@@ -1,4 +1,4 @@
-<img width="100%" src="assets/hero-2026.svg" alt="Nizar Zoubir — @Razen5 2026" />
+<img width="100%" src="assets/hero-2026-v2.svg" alt="Nizar Zoubir — @Razen5 2026" />
 
 **3D Technical Artist & pipeline developer.** Building tools, pipelines, and custom integrations for Houdini (KineFX, APEX, Python/VEX), Blender, and Maya, with a focus on USD/glTF and AI/3D workflows.
 
