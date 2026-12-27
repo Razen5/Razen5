@@ -1,4 +1,4 @@
-<a href="https://nizarzoubir.com"><img width="100%" src="assets/nizar.svg" alt="Nizar Zoubir — 3D Technical Artist and Pipeline Developer in Paris, France" /></a>
+<a href="https://nizarzoubir.com"><img width="100%" src="assets/nizar.svg" alt="2026 GitHub snapshot — 124 contributions, 1-day streak, peak month December, peak day Sunday. Four pull requests across Maya, Houdini and Blender." /></a>
 
 I build tools for artists working across **Houdini, Blender and Maya**. I write Python and VEX for rigging and simulation, and use USD and glTF to move assets between applications.
 
