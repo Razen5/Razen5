@@ -12,6 +12,19 @@ I build tools, pipelines, and custom integrations for **Houdini, Blender, and Ma
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Razen5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true" alt="Razen5's GitHub stats" />
+<img height="170" src="https://streak-stats.demolab.com?user=Razen5&theme=tokyonight&hide_border=true" alt="Razen5's GitHub streak" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razen5&theme=tokyonight" alt="Razen5's contribution activity" />
+
+</div>
+
 ## 🎯 Focus Areas
 
 - **Houdini**: Python, VEX, KineFX, APEX, and custom integrations
@@ -33,19 +46,6 @@ I build tools, pipelines, and custom integrations for **Houdini, Blender, and Ma
 ![USD](https://img.shields.io/badge/USD-5C2D91?style=for-the-badge&logo=openusd&logoColor=white)
 ![glTF](https://img.shields.io/badge/glTF-B5A642?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Razen5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true" alt="Razen5's GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=Razen5&theme=tokyonight&hide_border=true" alt="Razen5's GitHub streak" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razen5&theme=tokyonight" alt="Razen5's contribution activity" />
 
 </div>
 
