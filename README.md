@@ -1,5 +1,15 @@
 <div align="center">
 
+<img width="100%" src="https://ghchart.rshah.org/2ea043/Razen5" alt="Razen5's live GitHub contribution matrix" />
+
+<br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razen5&theme=tokyonight" alt="Razen5's contribution activity" />
+
+</div>
+
+<div align="center">
+
 # Hi, I'm Nizar Zoubir 👋
 
 ### 3D Technical Artist / Pipeline & Tooling Developer
@@ -19,9 +29,6 @@ I build tools, pipelines, and custom integrations for **Houdini, Blender, and Ma
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Razen5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true" alt="Razen5's GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=Razen5&theme=tokyonight&hide_border=true" alt="Razen5's GitHub streak" />
 
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razen5&theme=tokyonight" alt="Razen5's contribution activity" />
 
 </div>
 
