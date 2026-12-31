@@ -6,23 +6,6 @@
   </picture>
 </a>
 
-I build tools for artists working in **Houdini, Maya and Blender**. I use Python and VEX to automate rigging and simulation tasks, and USD and glTF to move assets between applications.
+<a href="https://nizarzoubir.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/inside-the-rig-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/inside-the-rig-light.svg"><img width="100%" src="assets/inside-the-rig-dark.svg" alt="Portfolio — Inside the rig. Project Violet maps 251 controls through correctives to deformation. Wing CFX uses guides, pinned roots and Vellum simulation."></picture></a>
 
-**[View my portfolio ↗](https://nizarzoubir.com)**
-
-## Open source
-
-| Project | What changed |
-| --- | --- |
-| [**AYON Houdini** · #548](https://github.com/ynput/ayon-houdini/pull/548) | Product creators now return the instance they create. |
-| [**AYON Maya** · #576](https://github.com/ynput/ayon-maya/pull/576) | Fixed an error when artists removed a referenced rig. |
-| [**Maya GLB IO** · #2](https://github.com/annomodtutorials/maya-glb-io/pull/2) | Fixed vertex color export for GLB files. |
-| [**Blender Launcher** · #495](https://github.com/Victor-IX/Blender-Launcher-V2/pull/495) | Fixed how the launcher replaces broken symbolic links on Linux. |
-
-## In the workshop
-
-**Project Violet · Facial rigging**  
-How do you keep a blink intact when the same performance also raises the upper eyelid? I’m testing that interaction on a facial rig with 251 controls.
-
-**Houdini · Feather simulation**  
-I’m testing how to keep overlapping wing feathers in the right order as the wing moves, while keeping each feather anchored at its root.
+<a href="https://github.com/ynput/ayon-houdini/pull/548"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ayon-houdini-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ayon-houdini-light.svg"><img width="25%" src="assets/ayon-houdini-dark.svg" alt="AYON Houdini #548 — Return the created instance"></picture></a><a href="https://github.com/ynput/ayon-maya/pull/576"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ayon-maya-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ayon-maya-light.svg"><img width="25%" src="assets/ayon-maya-dark.svg" alt="AYON Maya #576 — Fix an error when removing a referenced rig"></picture></a><a href="https://github.com/annomodtutorials/maya-glb-io/pull/2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/maya-glb-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/maya-glb-light.svg"><img width="25%" src="assets/maya-glb-dark.svg" alt="Maya GLB IO #2 — Preserve vertex colors on GLB export"></picture></a><a href="https://github.com/Victor-IX/Blender-Launcher-V2/pull/495"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blender-launcher-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/blender-launcher-light.svg"><img width="25%" src="assets/blender-launcher-dark.svg" alt="Blender Launcher #495 — Replace broken symbolic links on Linux"></picture></a>
