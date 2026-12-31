@@ -1,18 +1,22 @@
-<a href="https://nizarzoubir.com"><img width="100%" src="assets/nizar.svg" alt="2026 GitHub snapshot — 124 contributions, 1-day streak, peak month December, peak day Sunday. Four pull requests across Maya, Houdini and Blender." /></a>
+[![2026 weekly contributions and daily heatmap. 16,119 contributions over 159 active days. Longest streak 63 days. Peak week October 4–10 with 3,273 contributions. Selected pull requests include two for Maya, one for Houdini and one for Blender.](assets/activity.png)](https://nizarzoubir.com)
 
-I build tools for artists working across **Houdini, Blender and Maya**. I write Python and VEX for rigging and simulation, and use USD and glTF to move assets between applications.
+I build tools for artists working in **Houdini, Maya and Blender**. I use Python and VEX to automate rigging and simulation tasks, and USD and glTF to move assets between applications.
 
-[**View my portfolio ↗**](https://nizarzoubir.com)
+**[View my portfolio ↗](https://nizarzoubir.com)**
 
-## Selected open source contributions
+## Open source
 
-| Project | What I changed |
-| :--- | :--- |
-| [**AYON Houdini** · #548](https://github.com/ynput/ayon-houdini/pull/548) | Updated product creators to return the instance they create. |
-| [**AYON Maya** · #576](https://github.com/ynput/ayon-maya/pull/576) | Fixed an error that occurred when artists removed a referenced rig. |
-| [**Maya GLB IO** · #2](https://github.com/annomodtutorials/maya-glb-io/pull/2) | Fixed GLB export for meshes with vertex colors. |
+| Project | What changed |
+| --- | --- |
+| [**AYON Houdini** · #548](https://github.com/ynput/ayon-houdini/pull/548) | Product creators now return the instance they create. |
+| [**AYON Maya** · #576](https://github.com/ynput/ayon-maya/pull/576) | Fixed an error when artists removed a referenced rig. |
+| [**Maya GLB IO** · #2](https://github.com/annomodtutorials/maya-glb-io/pull/2) | Fixed vertex color export for GLB files. |
 | [**Blender Launcher** · #495](https://github.com/Victor-IX/Blender-Launcher-V2/pull/495) | Fixed how the launcher replaces broken symbolic links on Linux. |
 
 ## In the workshop
 
-I’m exploring procedural rigs and custom solvers with **KineFX and APEX**, alongside AI-assisted 3D reconstruction and generation.
+**Project Violet · Facial rigging**  
+How do you keep a blink intact when the same performance also raises the upper eyelid? I’m testing that interaction on a facial rig with 251 controls.
+
+**Houdini · Feather simulation**  
+I’m testing how to keep overlapping wing feathers in the right order as the wing moves, while keeping each feather anchored at its root.
