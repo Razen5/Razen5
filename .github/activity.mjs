@@ -50,10 +50,10 @@ const step=[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000].find(x=>peak<=3.5*x
 const label=i=>new Date(start+day*i).toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'2-digit'}).toUpperCase()
 const range=label(Math.max(0,wi*7-offset))+'–'+label(Math.min(a.length-1,wi*7-offset+6))
 function render(light) {
-const l='#dcff00', f=light?'#101317':'#f8f9ef', m=light?'#48525c':'#b4bbb6'
+const l='#dcff00', f=light?'#0b0d10':'#f8f9ef', m=light?'#454950':'#b4bbb6'
 const accent=light?f:l, hatch=light?'#647904':l
 const heat=light?['#edf0f2','#d9f673','#accf16','#668400','#203409']:['#202525','#576822','#829b22','#bee329',l]
-let s='<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="655"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="'+l+'" stop-opacity=".75"/><stop offset="1" stop-color="'+l+'" stop-opacity=".035"/></linearGradient><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="9" fill="'+hatch+'"/></pattern></defs><rect width="1500" height="655" fill="'+(light?'#ffffff':'#090b0c')+'" />'
+let s='<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="655"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="'+l+'" stop-opacity=".75"/><stop offset="1" stop-color="'+l+'" stop-opacity=".035"/></linearGradient><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="9" fill="'+hatch+'"/></pattern></defs><rect width="1500" height="655" fill="'+(light?'#f7f8f4':'#090b0c')+'" />'
 function t(x,y,v,z,c=f,mono=false,sk=0){s+='<text transform="translate('+x+' '+y+') skewX('+sk+')" font-family="'+(mono?'DejaVu Sans Mono':'Anton')+'" font-weight="'+(mono?'bold':'normal')+'" font-size="'+z+'" fill="'+c+'">'+v+'</text>'}
 function line(d,c=light?'#ced4db':'#373c3e',n=2){s+='<path d="'+d+'" stroke="'+c+'" fill="none" stroke-linejoin="round" stroke-width="'+n+'"/>'}
 if(light) s+='<path d="M31 22H390L377 65H18Z" fill="'+l+'"/>'
