@@ -22,7 +22,10 @@ async function calendar(y){
 }
 // Reject a public-only view when it misses the known 2026 history.
 const baseline=await calendar(2026)
-assert(baseline.totalContributions>=16119,'Calendar missing verified activity. Keeping the existing graph.')
+if (baseline.totalContributions < 16119) {
+  console.log('::warning::The 2026 calendar returned '+baseline.totalContributions+' of at least 16119 contributions. No changes. Set PROFILE_READ_TOKEN with read:user access for private contribution totals.')
+  process.exit(0)
+}
 const cal=year===2026?baseline:await calendar(year)
 const dates=cal.weeks.flatMap(w=>w.contributionDays).filter(d=>d.date.startsWith(year+'-'))
 assert.equal(dates.length,expected)
