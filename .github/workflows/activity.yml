@@ -29,8 +29,9 @@ jobs:
           echo "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab  $HOME/.local/share/fonts/Anton.ttf" | sha256sum -c -
           fc-cache -f
           inkscape activity.svg --export-width=2400 --export-filename=assets/activity.png
+          inkscape activity-light.svg --export-width=2400 --export-filename=assets/activity-light.png
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/activity.png
+          git add README.md assets/activity.png assets/activity-light.png
           git commit -m "Refresh GitHub activity graph"
           git push origin HEAD:main

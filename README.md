@@ -1,4 +1,10 @@
-[![2026 weekly contributions and daily heatmap. 16,119 contributions over 159 active days. Longest streak 63 days. Peak week October 4–10 with 3,273 contributions. Selected pull requests include two for Maya, one for Houdini and one for Blender.](assets/activity.png)](https://nizarzoubir.com)
+<a href="https://nizarzoubir.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.png">
+    <img width="100%" src="assets/activity.png" alt="2026 weekly contributions and daily heatmap. 16,119 contributions over 159 active days. Longest streak 63 days. Peak week October 4–10 with 3,273 contributions. Selected pull requests include two for Maya, one for Houdini and one for Blender.">
+  </picture>
+</a>
 
 I build tools for artists working in **Houdini, Maya and Blender**. I use Python and VEX to automate rigging and simulation tasks, and USD and glTF to move assets between applications.
 
