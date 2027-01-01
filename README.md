@@ -1,5 +1,5 @@
 <a href="https://nizarzoubir.com">
-  <img width="100%" src="assets/activity.svg" alt="2027 weekly contributions and daily heatmap. 1 contributions over 1 active days. Longest streak 1 days. Peak week JAN 01–JAN 01 with 1 contributions. Selected pull requests include two for Maya, one for Houdini and one for Blender.">
+  <img width="100%" src="assets/activity.svg?v=2027" alt="2027 weekly contributions and daily heatmap. 1 contributions over 1 active days. Longest streak 1 days. Peak week JAN 01–JAN 01 with 1 contributions. Selected pull requests include two for Maya, one for Houdini and one for Blender.">
 </a>
 
 <a href="https://nizarzoubir.com"><img width="100%" src="assets/inside-the-rig.svg" alt="Portfolio — Inside the rig. Project Violet maps 251 controls through correctives to deformation. Wing CFX uses guides, pinned roots and Vellum simulation."></a>
